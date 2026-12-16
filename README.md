@@ -2,9 +2,6 @@
 
 A RESTful backend API for collaborative project management built with **Node.js**, **Express 5**, and **MongoDB**.
 
-- **Detailed Code & Architecture Documentation:** [DOCS.md](./DOCS.md)
-- **Product Requirements Document:** [PRD.md](./PRD.md)
-
 ---
 
 ## Features
