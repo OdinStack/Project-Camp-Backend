@@ -9,8 +9,7 @@ A RESTful backend API for collaborative project management built with **Node.js*
 - **Authentication & Security:** User registration, email verification, JWT access/refresh token rotation (cookies & Bearer headers), password change, and forgot/reset password flows via Mailtrap.
 - **Project Management:** Create, list (with member counts), view, update, and delete projects.
 - **Team & Role Management:** Invite members by email and manage per-project roles (`admin`, `project_admin`, `member`).
-- **Tasks, Subtasks & Notes (In Progress):** Data models for tasks (with Multer file attachments), subtasks, and project notes; see [DOCS.md](./DOCS.md#11-implementation-status--known-quirks) for current route/controller status.
-
+- **Tasks, Subtasks & Notes (In Progress):** Data models for tasks (with Multer file attachments), subtasks, and project notes.
 ## Tech Stack
 
 - **Runtime & Framework:** Node.js (ESM), Express `^5.1.0`
